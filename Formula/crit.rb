@@ -1,28 +1,28 @@
 class Crit < Formula
   desc "Browser-based markdown review tool with inline commenting"
   homepage "https://github.com/tomasz-tomczyk/crit"
-  version "0.23.1"
+  version "0.23.2"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/tomasz-tomczyk/crit/releases/download/v0.23.1/crit-darwin-arm64"
-      sha256 "ca1b0c4d39639b3516188921712d0e3a43f3a1327bf59cb54eb86e087ea38ace"
+      url "https://github.com/tomasz-tomczyk/crit/releases/download/v0.23.2/crit-darwin-arm64"
+      sha256 "b97dcfb1c54f301cfba4a1b92edaaa6e9f9a3c0ba5230120aa79f6d8253fbd35"
     end
     on_intel do
-      url "https://github.com/tomasz-tomczyk/crit/releases/download/v0.23.1/crit-darwin-amd64"
-      sha256 "12ee963cae04c915d229fb787d2eb428aa98596879f94b6895b7eb09a3e3889c"
+      url "https://github.com/tomasz-tomczyk/crit/releases/download/v0.23.2/crit-darwin-amd64"
+      sha256 "3a3effd5afcd5843feadf1b326deb6271317988089abd027db74addbeb79534e"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/tomasz-tomczyk/crit/releases/download/v0.23.1/crit-linux-arm64"
-      sha256 "27cebe77a572919bb2248ce84778000ef1cf326de44c459fdacd3f8156df962c"
+      url "https://github.com/tomasz-tomczyk/crit/releases/download/v0.23.2/crit-linux-arm64"
+      sha256 "fc1cc46624d5573157336e96bc3b93c965cd649eb8168f966b8b93f77c0b4072"
     end
     on_intel do
-      url "https://github.com/tomasz-tomczyk/crit/releases/download/v0.23.1/crit-linux-amd64"
-      sha256 "309e086e488a2c37a11760aefb78d2d6089ebcf21a6447adba4360ae850e5c0d"
+      url "https://github.com/tomasz-tomczyk/crit/releases/download/v0.23.2/crit-linux-amd64"
+      sha256 "10aa756a3146362be3a349cc8223955e23a1cd6daa0abbb13dd500741f793a90"
     end
   end
 
@@ -32,6 +32,6 @@ class Crit < Formula
   end
 
   test do
-    assert_match "0.23.1", shell_output("#{bin}/crit --version").strip
+    assert_match "0.23.2", shell_output("#{bin}/crit --version").strip
   end
 end
